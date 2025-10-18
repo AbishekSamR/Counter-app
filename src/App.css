@@ -1,0 +1,75 @@
+.app-container {
+  background-image: url("./assets/gradientBackground.png"); /* path to your image */
+  background-size: cover; /* makes image cover the whole area */
+  background-repeat: no-repeat; /* prevents repeating */
+  background-position: center; /* centers the image */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  height: 100vh;
+  font-family: "Outfit", sans-serif;
+}
+
+.counter-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+marquee {
+  color: #ff4141;
+  font-family: "Outfit", sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  animation: marquee 10s linear infinite;
+}
+
+marquee > span {
+  margin-left: 60px;
+  color: #4b5563;
+  font-size: 25px;
+}
+
+h1 {
+  color: #1f2937;
+  font-weight: 600;
+}
+h2 {
+  color: #4b5563;
+  font-weight: 500;
+}
+h2 > span {
+  color: #1f2937;
+  font-weight: 400;
+}
+
+button {
+  font-family: "Outfit", sans-serif;
+  border-radius: 20px;
+  border: none;
+  width: 95px;
+  height: 30px;
+  color: #1f2937;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.counter-container > button:active {
+  transform: translateY(4px); /* moves button down */
+  box-shadow: 0 1px #388e3c; /* reduce shadow */
+}
+
+.increment-button {
+  background-color: #60a5fa;
+}
+
+.decrement-button {
+  background-color: #60a5fa;
+}
+
+.clear-button {
+  background-color: #f87171;
+}
